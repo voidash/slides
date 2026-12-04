@@ -377,7 +377,7 @@ let SZ=90;
 const common=[
 {sec:"00 / opening",cls:"L-split",html:()=>`<div class="col"><img class="wm" src="${IMG.wm}" alt="ampixa"><img class="wmd" src="${IMG.wmd}" alt="एम्पिक्सा ल्याब्स">${H(["building for the",{t:"human interaction layer.",c:C,tilt:1}],.72)}<p class="say">Agency. Ownership. What comes next.</p></div>
 <div class="col">${plate("rani","Rani: Nepali speech recognition, open weights. It hears the phone calls.","rani · hear","hear",2)}</div>
-${M([["eye",44,2,-8],["ear",-1,62,10],["star",93,88,14],["scribble",52,86,-6],["mouth",88,-2,8]])}`,
+${M([["eye",44,2,-8],["ear",-1,62,10],["star",93,88,14],["scribble",62,88,-6],["mouth",88,-2,8]])}`,
 notes:"Introduce yourself. Ask: who is a student, who is a working developer? Hands up."},
 {sec:"01 / audience",cls:"L-center",html:()=>`${H(["who is in the room?"],1)}<p class="say">Pick the path. Press <b>S</b> or <b>D</b>.</p>
 <div class="fork"><button onclick="choose('student')"><kbd>S</kbd> · students</button><button onclick="choose('developer')"><kbd>D</kbd> · developers</button></div>
@@ -388,7 +388,7 @@ const student=[
 {sec:"02 / agency",cls:"L-split",html:()=>`<div class="col">${H(["if I were a",{t:"first-year student",tilt:1},"again."],.82)}<p class="say">Assignments. University fees. Hobby projects. Limited compute.</p></div>
 <div class="col"><blockquote class="quote">Agency is one's ability to act on their will.<br>Face rejection early. Assume everything is learnable.<cite>ash9.dev · A Week of Curiosity #10</cite></blockquote>
 <blockquote class="quote">Commit earlier, expose sooner.<cite>ash9.dev · A Week of Curiosity #11</cite></blockquote></div>
-${M([["halo",46,4,0],["scribble",90,82,8],["hand",-1,74,-12],["eye",94,2,6]])}`,
+${M([["halo",46,4,0],["scribble",90,82,8],["hand",94,40,-12],["eye",94,2,6]])}`,
 notes:"I would probably converge on the same interests, but the constraints would be real. KU Computer Engineering. Agency = acting on your will before you feel qualified."},
 {sec:"03 / economics",cls:"L-left",html:()=>`${H(["the cost of trying",{t:"has changed.",c:C,tilt:1}],.9)}
 ${proof([["NPR 11k+","per month · university, my own recollection"],["$600","per month · my AI subscriptions today"],["35.10 MB","Ratna · the Nepali speech recognizer we ship"]])}
@@ -407,13 +407,13 @@ notes:"Be honest: I can't tell you what's next. In the coming days a degree won'
 
 const developer=[
 {sec:"02 / leverage",cls:"L-left",html:()=>`${H(["software got cheaper.",{t:"engineering did not",c:C,tilt:1},{t:"disappear.",c:C}],.82)}<p class="say">Implementation accelerates. Review, correctness and coordination remain.</p>
-${M([["chip",86,6,8,1.3],["skull",90,64,-6],["scribble",58,82,4]])}`,
+${M([["chip",86,6,8,1.3],["skull",90,64,-6],["scribble",84,86,4]])}`,
 notes:"Talk about your own workflow; distinguish prototype throughput from production throughput."},
 {sec:"03 / bottleneck",cls:"L-left",html:()=>`${H(["where does the system",{t:"jam now?",c:C,tilt:1}],.8)}
 <div class="ledger"><div><h3 class="lbl">cheaper</h3><p>code · UI · integrations</p></div><div><h3 class="lbl" style="color:var(--crimson)">still difficult</h3><p>evaluation · data · reliability</p></div></div>
 ${proof([["89","posts submitted to our blog queue, mostly by coding agents"],["8","survived review and were published"],["81","still in draft or waiting on input"]],"build")}
 ${rec(`bemine blog list, 2026-12-04: 8 published · 78 draft · 3 needs_input · <a href="https://ampixa.com/blog/">ampixa.com/blog</a>`)}
-${M([["eye",88,4,6],["arrow",92,56,30],["copyright",-1,80,-8]])}`,
+${M([["eye",88,4,6],["copyright",-1,80,-8]])}`,
 notes:"Connect to 'Cheap to Check, Hard to Want': the verifier matters. Our own agents (Bemine) write more research posts than we can review. Writing got cheap; checking did not."},
 {sec:"04 / ownership",cls:"L-split",html:()=>`<div class="col">${H(["an API is not",{t:"the same as",tilt:1},{t:"a capability.",c:C}],.82)}
 <ul class="chain"><li><span>weights</span><i>·</i><b>yours to fine-tune</b></li><li><span>runtime</span><i>·</i><b>yours to shrink</b></li><li><span>data</span><i>·</i><b>yours to fix</b></li><li><span>evaluation</span><i>·</i><b>yours to trust</b></li><li><span>distribution</span><i>·</i><b>yours to ship</b></li></ul></div>
@@ -442,7 +442,7 @@ ${M([["mic",86,6,8,1.4],["mouth",92,60,-8],["scribble",60,4,6]])}`,
 notes:"The technical beginning, not a claim that the original architecture was ours. Piper is an open TTS; fine-tuning it is where the questions started."},
 {sec:"07 / the moment",cls:"L-left",html:()=>`${H(["my aunt was editing",{t:"photos with chatgpt.",tilt:1}],.86)}
 <p class="say" style="font-size:calc(var(--u)*2.8)">And I wondered: why couldn’t <b style="color:var(--crimson)">my grandmother</b> do this too?</p>
-${M([["eye",84,4,8,1.4],["hand",88,58,-10,1.4],["phone",4,78,-12],["halo",60,0,0]])}`,
+${M([["eye",84,4,8,1.4],["hand",88,58,-10,1.4],["phone",94,30,-12],["halo",60,0,0]])}`,
 notes:"Tell the actual anecdote. The goal is access without requiring literacy or English. A text box assumes you can read, type and think in English."},
 {sec:"08 / ampixa",cls:"L-split",html:()=>`<div class="col">${tape("who we are")}
 ${H(["we bring human interaction",{t:"to computers.",c:C,tilt:1}],.56)}
@@ -474,20 +474,20 @@ notes:"63 projects, not all products. The research pieces become parts: the reco
 <p class="say">Listen while speaking. Know when to stop. Know when to respond.</p>
 <ul class="chain"><li><span>say</span><i>→</i><b>anything, in Nepali or English</b></li><li><span>hear</span><i>→</i><b><span class="dev">हजुर</span> while it thinks</b></li><li><span>ask</span><i>→</i><b>a balance, the weather, an auspicious date</b><small>mock tools · nothing real is charged or booked</small></li></ul></div>
 <div class="col"><a class="demo" style="--lane:var(--converse);--r:1.4deg" href="https://kura.zapper.cloud/" target="_blank" rel="noopener"><img src="${IMG.kura}" alt=""><h3>// demo · call kura</h3><p>It sometimes answers whoever is loudest in the room, not whoever is on the phone.</p><span class="st"><b class="login">login</b>kura.zapper.cloud · gate checked 2026-12-04</span></a></div>
-${M([["ear",42,0,-8],["phone",-1,86,10]])}`,
+${M([["ear",42,0,-8]])}`,
 notes:"Kura is a duplex phone agent: barge-in, echo cancellation, turn-taking. Call it live. The panel line is its most common real failure; a quiet room will never show it, so invite someone to talk over you. Laptop-speaker calls also lose words while Kura is talking (the echo problem)."},
-{sec:"14 / architecture",cls:"L-left",html:()=>`${H(["what. who. how.",{t:"and when.",c:C,tilt:1}],.8)}
-<ul class="chain k"><li><span class="w">what</span><span>ASR</span><i>→</i><b>words</b></li><li><span class="w">who</span><span>ECAPA</span><i>→</i><b>speaker embeddings</b></li><li><span class="w">how</span><span>prosody</span><i>→</i><b>vocal cues</b></li><li><span class="w">when</span><span>turn-taking</span><i>→</i><b>timing</b></li><li><span class="w">think</span><span>LLM</span><i>→</i><b>reasoning</b></li><li><span class="w">say</span><span>TTS</span><i>→</i><b>response</b></li></ul>
-<p class="lbl" style="color:var(--ink-2);margin-top:calc(var(--u)*1.2)">// conceptual · not every part is deployed in kura</p>
-${M([["ear",86,4,8,1.3],["mouth",90,58,-6,1.2],["chip",64,82,10]])}`,
-notes:"Conceptual architecture, not a claim that every component is deployed in Kura."},
-{sec:"15 / technofeudalism",cls:"L-split",html:()=>`<div class="col">${H([{t:"a free market",c:G,strike:true}],.5)}${H([{t:"a cloud fief.",c:C,crown:true,tilt:1}],.72)}
+{sec:"14 / technofeudalism",cls:"L-split",html:()=>`<div class="col">${H([{t:"a free market",c:G,strike:true}],.5)}${H([{t:"a cloud fief.",c:C,crown:true,tilt:1}],.72)}
 <p class="say">On Amazon, sellers don’t meet buyers in a market. They pay rent to the lord who owns the place where buyers are. Varoufakis calls it <i>cloud rent</i>.</p>
 ${proof([["50%+","Amazon’s average cut of a third-party seller’s revenue, 2022 · referral + fulfilment + ads"],["~40%","the same cut five years earlier"]],"converse")}
 ${rec(`<a href="https://www.marketplacepulse.com/articles/amazon-takes-a-50-cut-of-sellers-revenue">Marketplace Pulse, 2023</a> · Amazon says FBA is cheaper than rival logistics · Y. Varoufakis, <i>Technofeudalism</i>, 2023`)}</div>
 <div class="col"><ul class="chain" style="margin-top:0"><li><span>lord</span><i>→</i><b>owns the platform</b><small>Amazon, Apple, Google, Meta</small></li><li><span>land</span><i>→</i><b>cloud capital</b><small>servers, algorithms, the attention of every buyer</small></li><li><span>vassal</span><i>→</i><b>the seller</b><small>pays rent to reach customers</small></li><li><span>serf</span><i>→</i><b>you</b><small>post, click, review, rate: unpaid work that improves the lord’s land</small></li><li><span>rent</span><i>→</i><b>cloud rent</b><small>not profit from competing, a toll for access</small></li></ul></div>
 ${M([["skull",44,0,8],["copyright",94,2,-10],["hand",-1,86,8],["phone",94,86,-8]])}`,
 notes:"Introduce Yanis Varoufakis' Technofeudalism (2023): capitalism ran on profit from markets; the platforms replaced markets with fiefs and live on rent. Amazon is the cleanest example: Marketplace Pulse estimated its average take from third-party sellers passed 50% in 2022 (about 15% referral, 20–35% fulfilment, up to 15% ads), up from ~40% five years before. Be fair: fulfilment is a real service and Amazon says it is cheaper than alternatives; ads are where it stops being optional. Varoufakis himself puts the seller rent at 35–40%. This is an AWS event: the point is not 'AWS bad', it's 'rent compute, don't let anyone own your weights, data or users'. That leads straight to the next slide."},
+{sec:"15 / antithesis",cls:"L-split",html:()=>`<div class="col">${H([{t:"$20 a month",c:G,strike:true}],.46)}${H([{t:"a boardroom vote",c:G,strike:true,tilt:2}],.46)}${H(["grandma is",{t:"worth building for.",c:C,crown:true,tilt:1}],.6)}
+<p class="say">No subscription between her and the machine. Nobody in a boardroom deciding which people are worth the work.</p></div>
+<div class="col"><ul class="chain" style="margin-top:0"><li><span>lord</span><i>→</i><b>nobody</b><small>open weights you can download · huggingface.co/ampixa</small></li><li><span>land</span><i>→</i><b>her own device</b><small>a browser tab, a laptop CPU, a phone line</small></li><li><span>rent</span><i>→</i><b>none</b><small>no subscription; the small models run offline</small></li><li><span>serf</span><i>→</i><b>nobody</b><small>on-device models keep her voice on her device</small></li><li><span>who counts</span><i>→</i><b style="color:var(--crimson)">everyone</b><small>Nepali, Newari, Limbu, Dhimal, Gurung, and the languages no market would pick</small></li></ul></div>
+${M([["halo",44,0,0],["ear",94,2,-8],["star",94,86,10]])}`,
+notes:"The antithesis. Grandma can't be gated by a $20 subscription, and no one in a boardroom should decide which group of people is worth working on. That's what Ampixa is for: models small enough to run on what people already own, released openly, built for languages a market would never prioritise. Be honest if asked: we stand on open weights others released (Gemma, AI4Bharat's encoder under Rani, Audio8 under Eka). That's the point: openness is what lets a small lab work for grandma. Receipts: the project wall on ampixa.com (Limbu TTS, LimbuOCR, Dhimal G2P, Gurung frontend, Newa); Ratna, sanoOCR, sanoTTS run on-device."},
 {sec:"16 / self-ownership",cls:"L-split",html:()=>`<div class="col">${H(["self-ownership,",{t:"all the way down.",c:C,tilt:1}],.74)}
 <blockquote class="quote">My lifelong pursuit, no matter how time and environment shifts. It’s going to be self-ownership.<cite>ash9.dev/about</cite></blockquote>
 <blockquote class="quote">Privacy by design, not privacy by policy.<cite>ash9.dev · A Week of Curiosity #10, on the Trustless Manifesto</cite></blockquote></div>
@@ -523,7 +523,17 @@ function render(){
  $("bar").style.width=(100*(i+1)/d.length)+"%";
  history.replaceState(null,"","#"+(i+1)+(path==="developer"?"d":""));
  try{Scrawl.all(st)}catch(e){console.error("scrawl failed",e)}
+ clearMotifs(st);
 }
+// spec: motifs live at the edges, never on a word that matters. Hide any sticker that touches content.
+function clearMotifs(st){
+ const sel=".slide p,.slide li,.slide blockquote,.slide .plate,.slide .demo,.slide .proof,.slide .rec,.slide .scrawl-c,.slide .tape,.slide .ledger>div,.slide .wall,.slide .fork button,.slide .wm,.slide .wmd,.slide .legend";
+ const boxes=[...st.querySelectorAll(sel)].map(e=>e.getBoundingClientRect()).filter(r=>r.width&&r.height);
+ st.querySelectorAll(".motif").forEach(m=>{const r=m.getBoundingClientRect(),p=r.width*.12;
+  const hit=boxes.some(b=>r.left+p<b.right&&r.right-p>b.left&&r.top+p<b.bottom&&r.bottom-p>b.top);
+  if(hit)m.style.display="none"})
+}
+addEventListener("load",()=>clearMotifs(document.getElementById("stage")));
 function choose(p){path=p;i=2;render()}
 function move(n){i=Math.max(0,Math.min(deck().length-1,i+n));render()}
 function full(){if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen().catch(e=>console.error(e))}
