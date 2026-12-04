@@ -374,7 +374,7 @@ let SZ=90;
 // each: {sec, cls, html(), notes}
 const common=[
 {sec:"00 / opening",cls:"L-split",html:()=>`<div class="col"><img class="wm" src="${IMG.wm}" alt="ampixa"><img class="wmd" src="${IMG.wmd}" alt="एम्पिक्सा ल्याब्स">${H(["building for the",{t:"human interaction layer.",c:C,tilt:1}],.72)}<p class="say">Agency. Ownership. What comes next.</p></div>
-<div class="col">${plate("kura","A phone agent hears <span class='dev'>हजुर</span> in a room where everyone sounds the same.","kura · converse","converse",2)}</div>
+<div class="col">${plate("rani","Rani: Nepali speech recognition, open weights. It hears the phone calls.","rani · hear","hear",2)}</div>
 ${M([["eye",44,2,-8],["ear",-1,62,10],["star",93,88,14],["scribble",52,86,-6],["mouth",88,-2,8]])}`,
 notes:"Introduce yourself. Ask: who is a student, who is a working developer? Hands up."},
 {sec:"01 / audience",cls:"L-center",html:()=>`${H(["who is in the room?"],1)}<p class="say">Pick the path. Press <b>S</b> or <b>D</b>.</p>
@@ -437,7 +437,7 @@ const WALL=[
 
 const tail=[
 {sec:"06 / origin",cls:"L-left",html:()=>`${H(["it started",{t:"with piper.",c:C,tilt:1}],1)}
-<ul class="chain"><li><span>fine-tuning</span><i>→</i><b>a voice that sounded almost Nepali</b></li><li><span>encoders</span><i>→</i><b>why "almost"?</b></li><li><span>adversarial</span><i>→</i><b>training against a critic</b></li><li><span>then</span><i>→</i><b><span data-crown>curiosity</span></b></li></ul>
+<ul class="chain"><li><span>fine-tuning</span><i>→</i><b>a voice that sounded almost Nepali</b></li><li><span>encoders</span><i>→</i><b>why "almost"?</b></li><li><span>adversarial</span><i>→</i><b>training against a critic</b></li><li><span>then</span><i>→</i><b style="color:var(--crimson)">curiosity</b></li></ul>
 ${M([["mic",86,6,8,1.4],["mouth",92,60,-8],["scribble",60,4,6]])}`,
 notes:"The technical beginning, not a claim that the original architecture was ours. Piper is an open TTS; fine-tuning it is where the questions started."},
 {sec:"07 / the moment",cls:"L-left",html:()=>`${H(["my aunt was editing",{t:"photos with chatgpt.",tilt:1}],.86)}
@@ -460,50 +460,40 @@ ${rec(`<a href="https://ampixa.com/blog/ratna-small-streaming-nepali-speech-reco
 <div class="col">${plate("ratna","Ratna trades accuracy for size. Exact phone-number capture is still a failure.","ratna · hear","hear",-1.8)}</div>
 ${M([["chip",40,0,10],["copyright",94,86,-8],["halo",-1,84,0]])}`,
 notes:"Why browser inference, open weights and edge deployment matter: privacy by design, not by policy. If it runs on the device, nobody can take it away or read the audio."},
-{sec:"11 / honest numbers",cls:"L-split",html:()=>`<div class="col">${H([{t:"state of the art",c:G,strike:true}],.62)}<div style="height:calc(var(--u)*2.6)"></div>${H([{t:"which number is real?",c:C,tilt:1}],.7)}
-${proof([["33.5","WER · Rani greedy, NepTel 0.2 phone calls · lowest of ranked systems"],["30.6","WER · Rani, 127 private customer-service calls"],["10.43","CER · Rani on FLEURS read speech · AI4Bharat scores 7.43, we lose"]],"hear")}
-${rec(`<a href="https://ampixa.com/blog/nepaliconformer-is-now-rani/">ampixa.com/blog/nepaliconformer-is-now-rani</a> · <a href="https://github.com/Ampixa/rani-asr/blob/master/RESULTS.md">RESULTS.md</a>`)}</div>
-<div class="col">${plate("rani","Rani wins on phone calls and loses on clean read speech. Both go in the same report.","rani · hear","hear",1.6)}</div>
-${M([["eye",44,0,8],["skull",94,86,-6]])}`,
-notes:"Every number carries its test set. A benchmark win on one set and a loss on another are both the result. Never splice two runs into one number."},
-{sec:"12 / kept negatives",cls:"L-left",html:()=>`${H(["write down",{t:"what did not work.",c:C,tilt:1}],.82)}
-<ul class="chain"><li><span>Eka</span><i>→</i><b>318.8 → 575 hours of data: error 12.39% → 12.42%</b><small>more data did not move it · 784 preference-training updates did</small></li>
-<li><span>Ratna</span><i>→</i><b>exact phone-number capture remains a failure</b><small>stated in the release, not hidden in an appendix</small></li>
-<li><span>Kura echo</span><i>→</i><b>cleaner echo, missing words: failed its release gate</b><small>unpublished draft · not enabled on the live agent</small></li></ul>
-${rec(`<a href="https://ampixa.com/blog/575-hours-did-not-fix-audio8-s-nepali-words-784-updates-did/">blog/eka</a> · <a href="https://ampixa.com/blog/ratna-small-streaming-nepali-speech-recognition-on-a-cpu/">blog/ratna</a> · Kura AEC: Bemine draft, not yet reviewed`)}
-${M([["skull",88,4,8,1.4],["scribble",92,62,-6],["star",62,0,10]])}`,
-notes:"Life is a long series of small experiments. Trying is the work; the failures are data. Kura echo result is a DRAFT — say 'we are still checking it'."},
-{sec:"13 / live",cls:"L-left",html:()=>`${H(["let the models",{t:"do the talking.",c:C,tilt:1}],.72)}
-<div class="demos">${[["sanoocr","read","sanoOCR","Nepali handwriting, read on your device.","https://ampixa.com/sanoocr/","live",-1],["ratna","hear","Ratna ASR","Nepali text while you speak, in a 35 MB model.","https://ampixa.com/ratna/","login",1],["talkinghead","speak","talkinghead","One photo and any voice become a talking video.","https://ampixa.com/talkinghead/demo","live",-.8],["sanotts","speak","sanoTTS","A tiny voice that runs in your browser.","https://ampixa.com/sanotts/","live",1.2]].map(([k,lane,t,must,href,st,r])=>`<a class="demo" style="--lane:var(--${lane});--r:${r}deg" href="${href}" target="_blank" rel="noopener"><img src="${IMG[k]}" alt=""><h3>${t}</h3><p>${must}</p><span class="st"><b class="${st}">${st}</b>page checked 2026-12-04</span></a>`).join("")}</div>
+{sec:"11 / live",cls:"L-left",html:()=>`${H(["let the models",{t:"do the talking.",c:C,tilt:1}],.72)}
+<div class="demos" style="grid-template-columns:repeat(5,minmax(0,1fr))">${[["kura","converse","Kura","Call it. Talk in Nepali or English.","https://kura.zapper.cloud/","login",-1.2],["sanoocr","read","sanoOCR","Nepali handwriting, read on your device.","https://ampixa.com/sanoocr/","live",1],["ratna","hear","Ratna ASR","Nepali text while you speak, in a 35 MB model.","https://ampixa.com/ratna/","login",-.8],["talkinghead","speak","talkinghead","One photo and any voice become a talking video.","https://ampixa.com/talkinghead/demo","live",1.2],["sanotts","speak","sanoTTS","A tiny voice that runs in your browser.","https://ampixa.com/sanotts/","live",-.6]].map(([k,lane,t,must,href,st,r])=>`<a class="demo" style="--lane:var(--${lane});--r:${r}deg" href="${href}" target="_blank" rel="noopener"><img src="${IMG[k]}" alt=""><h3>${t}</h3><p>${must}</p><span class="st"><b class="${st}">${st}</b><span style="white-space:nowrap">checked 2026-12-04</span></span></a>`).join("")}</div>
 ${M([["arrow",90,0,-30],["eye",-1,0,6]])}`,
-notes:"Open demos in separate tabs. Ratna may require login. If the network fails, explain the intended demo. 'page checked' means the page loads, not that the backend answered — try them before the talk."},
-{sec:"14 / compounding",cls:"L-split",html:()=>`<div class="col">${H(["research compounds.",{t:"products emerge.",c:C,tilt:1}],.72)}
-<ul class="chain"><li><span>speech</span><i>→</i><b>keyboards, captions</b></li><li><span>voice</span><i>→</i><b>dubbing, talking heads</b></li><li><span>OCR</span><i>→</i><b>documents, archives</b></li><li><span>all of it</span><i>→</i><b><span data-crown>Kura</span></b></li></ul></div>
+notes:"Open demos in separate tabs, Kura first. Kura and Ratna are behind a password: log in before the talk. 'checked' means the page loads, not that the backend answered. If the network fails, explain the intended demo."},
+{sec:"12 / compounding",cls:"L-split",html:()=>`<div class="col">${H(["research compounds.",{t:"products emerge.",c:C,tilt:1}],.72)}
+<ul class="chain"><li><span>speech</span><i>→</i><b>keyboards, captions</b></li><li><span>voice</span><i>→</i><b>dubbing, talking heads</b></li><li><span>OCR</span><i>→</i><b>documents, archives</b></li><li><span>all of it</span><i>→</i><b style="color:var(--crimson)">Kura</b></li></ul></div>
 <div class="col">${plate("sanoocr","873,889 parameters. Handwriting read in the browser, nothing uploaded.","sanoocr · read","read",-1.4)}</div>
 ${M([["chip",44,0,8],["hand",94,84,-8]])}`,
 notes:"63 projects, not all products. The research pieces become parts: the recognizer, the voice, the reader all end up inside one agent."},
-{sec:"15 / kura",cls:"L-split",html:()=>`<div class="col">${H(["conversation is not",{t:"request / response.",c:G,strike:true,tilt:1}],.7)}
+{sec:"13 / kura",cls:"L-split",html:()=>`<div class="col">${H(["conversation is not",{t:"request / response.",c:G,strike:true,tilt:1}],.7)}
 <div class="wave" aria-hidden="true">${"<i></i>".repeat(9)}<i class="q"></i><i class="q"></i>${"<i></i>".repeat(7)}</div>
-<p class="say">Listen while speaking. Know when to stop. Know when to respond.</p></div>
-<div class="col">${plate("kura","The crowd is identical on purpose: the system can’t tell who is calling either.","kura · converse","converse",1.8)}</div>
-${M([["ear",42,0,-8],["phone",-1,80,10]])}`,
-notes:"Introduce Kura as a duplex agent: barge-in, echo cancellation, turn-taking. Users on laptop-speaker calls reported missing words while the agent was talking — that is the echo problem."},
-{sec:"16 / architecture",cls:"L-left",html:()=>`${H(["what. who. how.",{t:"and when.",c:C,tilt:1}],.8)}
+<p class="say">Listen while speaking. Know when to stop. Know when to respond.</p>
+<ul class="chain"><li><span>say</span><i>→</i><b>anything, in Nepali or English</b></li><li><span>hear</span><i>→</i><b><span class="dev">हजुर</span> while it thinks</b></li><li><span>ask</span><i>→</i><b>a balance, the weather, an auspicious date</b><small>mock tools · nothing real is charged or booked</small></li></ul></div>
+<div class="col"><a class="demo" style="--lane:var(--converse);--r:1.4deg" href="https://kura.zapper.cloud/" target="_blank" rel="noopener"><img src="${IMG.kura}" alt=""><h3>// demo · call kura</h3><p>It sometimes answers whoever is loudest in the room, not whoever is on the phone.</p><span class="st"><b class="login">login</b>kura.zapper.cloud · gate checked 2026-12-04</span></a></div>
+${M([["ear",42,0,-8],["phone",-1,86,10]])}`,
+notes:"Kura is a duplex phone agent: barge-in, echo cancellation, turn-taking. Call it live. The panel line is its most common real failure; a quiet room will never show it, so invite someone to talk over you. Laptop-speaker calls also lose words while Kura is talking (the echo problem)."},
+{sec:"14 / architecture",cls:"L-left",html:()=>`${H(["what. who. how.",{t:"and when.",c:C,tilt:1}],.8)}
 <ul class="chain k"><li><span class="w">what</span><span>ASR</span><i>→</i><b>words</b></li><li><span class="w">who</span><span>ECAPA</span><i>→</i><b>speaker embeddings</b></li><li><span class="w">how</span><span>prosody</span><i>→</i><b>vocal cues</b></li><li><span class="w">when</span><span>turn-taking</span><i>→</i><b>timing</b></li><li><span class="w">think</span><span>LLM</span><i>→</i><b>reasoning</b></li><li><span class="w">say</span><span>TTS</span><i>→</i><b>response</b></li></ul>
 <p class="lbl" style="color:var(--ink-2);margin-top:calc(var(--u)*1.2)">// conceptual · not every part is deployed in kura</p>
 ${M([["ear",86,4,8,1.3],["mouth",90,58,-6,1.2],["chip",64,82,10]])}`,
 notes:"Conceptual architecture, not a claim that every component is deployed in Kura."},
-{sec:"17 / infrastructure",cls:"L-left",html:()=>`${H(["cloud when useful.",{t:"local when possible.",c:C,tilt:1}],.82)}
-<div class="ledger"><div><h3 class="lbl">device</h3><p>capture · small models · privacy</p></div><div><h3 class="lbl" style="color:var(--crimson)">cloud / aws</h3><p>data · training · GPU serving</p></div>
-<div><p class="m">browser: sanoOCR, sanoTTS<br>laptop CPU: Ratna, Eka</p></div><div><p class="m">S3: datasets<br>EC2 GPU: training, serving<br>WebRTC: audio transport</p></div></div>
-${M([["chip",88,4,8,1.3],["phone",92,62,-10],["halo",64,0,0]])}`,
-notes:"Example AWS architecture: S3 for datasets, EC2 GPU for training/serving, WebRTC for audio transport. 200 concurrent calls is a design challenge, not a measured result. Power cuts are routine here — our agent harness (Bemine) resumes training sessions after them."},
-{sec:"18 / next",cls:"L-left",html:()=>`${H(["what remains",{t:"scarce?",c:C,tilt:1}],1)}
+{sec:"15 / self-ownership",cls:"L-split",html:()=>`<div class="col">${H(["self-ownership,",{t:"all the way down.",c:C,tilt:1}],.74)}
+<blockquote class="quote">My lifelong pursuit, no matter how time and environment shifts. It’s going to be self-ownership.<cite>ash9.dev/about</cite></blockquote>
+<blockquote class="quote">Privacy by design, not privacy by policy.<cite>ash9.dev · A Week of Curiosity #10, on the Trustless Manifesto</cite></blockquote></div>
+<div class="col"><div class="ledger" style="grid-template-columns:1fr"><div><h3 class="lbl">hardware you hold</h3><p class="m">browser · sanoOCR, sanoTTS<br>laptop CPU · Ratna, Eka<br>one Mac Studio · Newa<br>one machine · Kura’s live callers</p></div>
+<div><h3 class="lbl" style="color:var(--crimson)">rented, never depended on</h3><p class="m">cloud GPUs for training runs<br>swap the provider, keep the weights</p></div></div></div>
+${M([["chip",44,0,8,1.2],["copyright",94,4,-8],["halo",-1,86,0],["hand",92,84,-10]])}`,
+notes:"Tie back to the about page: self-ownership. Cryptography and the hardware that stores and moves information are the two ingredients. For the AWS crowd: rent the cloud for what you can't own yet (S3 for datasets, EC2 GPUs for training, burst serving), but keep the weights, the data and the evaluation yours. Kura's single machine: the 2026-10-26 deploy runs 4 callers at once; a 5th is turned away."},
+{sec:"16 / next",cls:"L-left",html:()=>`${H(["what remains",{t:"scarce?",c:C,tilt:1}],1)}
 <p class="say" style="font-size:calc(var(--u)*2.6)">Curiosity. Judgment. Data. Ownership. <b style="color:var(--crimson)">A problem worth solving.</b></p>
 <blockquote class="quote">Talent ≠ outcome. Effort ≠ reward. Keep showing up.<cite>ash9.dev · A Week of Curiosity #11</cite></blockquote>
 ${M([["halo",86,4,0,1.4],["star",90,62,12],["eye",62,0,-6]])}`,
 notes:"Invite the audience to choose a problem that matters to them."},
-{sec:"19 / closing",cls:"L-split",html:()=>`<div class="col">${H(["build something",{t:"you have a reason",tilt:1},{t:"to care about.",c:C,crown:true}],.8)}
+{sec:"17 / closing",cls:"L-split",html:()=>`<div class="col">${H(["build something",{t:"you have a reason",tilt:1},{t:"to care about.",c:C,crown:true}],.8)}
 <p class="big-links"><a href="https://ampixa.com" target="_blank" rel="noopener">ampixa.com</a><a href="https://ash9.dev" target="_blank" rel="noopener">ash9.dev</a></p></div>
 <div class="col">${tape("questions?")}<img class="wm" src="${IMG.wm}" alt="ampixa" style="width:100%"><img class="wmd" src="${IMG.wmd}" alt="एम्पिक्सा ल्याब्स" style="width:60%"></div>
 ${M([["eye",44,0,-8],["ear",-1,60,10],["mouth",94,4,8],["hand",94,76,-10],["star",50,84,6]])}`,
